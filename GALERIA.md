@@ -1,8 +1,8 @@
 <a id="top"></a>
 
-# Cromo · Galeria
+# Chrome Flux · Galeria
 
-[Apresentação](LEIA-ME.md) · [English](GALLERY.md) · [Baixar addon](https://github.com/LuanCF4/Horus-Cromo/releases/download/v1.0.0/Cromo.horusaddon)
+[Apresentação](LEIA-ME.md) · [English](GALLERY.md) · [Baixar addon](https://github.com/LuanCF4/Horus-Cromo/releases/download/v1.0.1/Chrome-Flux.horusaddon)
 
 O Hórus renderizou cada exemplo abaixo. Abra as imagens em tamanho real para conferir os reflexos e as bordas. A primeira linha mostra os originais.
 

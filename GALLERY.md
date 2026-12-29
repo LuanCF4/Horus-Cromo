@@ -1,8 +1,8 @@
 <a id="top"></a>
 
-# Cromo · Gallery
+# Chrome Flux · Gallery
 
-[Overview](README.md) · [Português](GALERIA.md) · [Download addon](https://github.com/LuanCF4/Horus-Cromo/releases/download/v1.0.0/Cromo.horusaddon)
+[Overview](README.md) · [Português](GALERIA.md) · [Download addon](https://github.com/LuanCF4/Horus-Cromo/releases/download/v1.0.1/Chrome-Flux.horusaddon)
 
 Hórus rendered every example below. Open any image at full size to check highlights and fine edges. The first row shows the input.
 
